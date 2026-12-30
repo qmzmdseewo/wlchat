@@ -2,6 +2,7 @@
   "api": "https://1f8d286cbd2ba6.app.lhr.life",
   "server": "https://1f8d286cbd2ba6.app.lhr.life",
   "url": "https://1f8d286cbd2ba6.app.lhr.life",
-  "via": "localhost.run",
-  "updated": "2026-12-30T17:44:32.986Z"
+  "direct": "http://[2408:824e:ab00:8900:5098:5cf6:0332:11a9]:8090",
+  "via": "mixed",
+  "updated": "2026-12-30T17:51:30.515Z"
 }
