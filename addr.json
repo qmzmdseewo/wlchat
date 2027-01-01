@@ -1,9 +1,9 @@
 {
-  "api": "https://d828fe121a4a46.app.lhr.life",
-  "server": "https://d828fe121a4a46.app.lhr.life",
-  "url": "https://d828fe121a4a46.app.lhr.life",
+  "api": "https://f542aebfc36611.app.lhr.life",
+  "server": "https://f542aebfc36611.app.lhr.life",
+  "url": "https://f542aebfc36611.app.lhr.life",
   "direct": "http://[2408:824e:ab00:8900:5098:5cf6:0332:11a9]:8090",
-  "tunnel": "https://d828fe121a4a46.app.lhr.life",
+  "tunnel": "https://f542aebfc36611.app.lhr.life",
   "via": "ipv6",
-  "updated": "2027-01-01T00:55:07.661Z"
+  "updated": "2027-01-01T01:15:08.123Z"
 }
